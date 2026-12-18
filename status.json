@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-18T06:39:45.366Z",
+  "fetched_at": "2026-12-18T13:21:21.215Z",
   "source": "https://www.grousemountain.com/current_conditions",
-  "report_time_text": "9:00 PM Report",
+  "report_time_text": "6:00 AM Report",
   "lifts": {
     "Olympic Express High-Speed Quad Chair": "closed",
     "Peak Quad Chair": "closed",
     "Screaming Eagle High-Speed Quad Chair": "closed",
-    "Greenway Quad Chair": "closed",
+    "Greenway Quad Chair": "open",
     "Magic Carpet": "closed",
     "Short Cut Handle Tow": "closed"
   },
   "trails": {
     "Chalet Road": "closed",
-    "Paradise": "closed",
+    "Paradise": "open",
     "Ski Wee": "closed",
     "The Cut": "closed",
     "Blue Face": "closed",
