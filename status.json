@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-23T16:00:45.816Z",
+  "fetched_at": "2026-12-23T21:15:22.172Z",
   "source": "https://www.grousemountain.com/current_conditions",
-  "report_time_text": "9:00 AM Report",
+  "report_time_text": "12:00 PM Report",
   "lifts": {
-    "Olympic Express High-Speed Quad Chair": "closed",
-    "Peak Quad Chair": "open",
+    "Olympic Express High-Speed Quad Chair": "open",
+    "Peak Quad Chair": "unknown",
     "Screaming Eagle High-Speed Quad Chair": "open",
     "Greenway Quad Chair": "open",
-    "Magic Carpet": "closed",
+    "Magic Carpet": "open",
     "Short Cut Handle Tow": "closed"
   },
   "trails": {
@@ -19,7 +19,7 @@
     "Centennial": "closed",
     "Deliverance": "closed",
     "Dogleg": "closed",
-    "Expo": "closed",
+    "Expo": "open",
     "Heaven's Sake": "open",
     "Lower Buckhorn": "closed",
     "Lower Peak": "open",
