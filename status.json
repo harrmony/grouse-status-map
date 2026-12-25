@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-25T20:04:01.613Z",
+  "fetched_at": "2026-12-25T23:53:01.578Z",
   "source": "https://www.grousemountain.com/current_conditions",
-  "report_time_text": "12:00 PM Report",
+  "report_time_text": "4:28 PM Report",
   "lifts": {
     "Olympic Express High-Speed Quad Chair": "open",
     "Peak Quad Chair": "closed",
@@ -43,7 +43,7 @@
     "Coola's Corner": "closed",
     "Chimney": "closed",
     "Upper Blazes": "closed",
-    "Mountain Highway": "open",
+    "Mountain Highway": "closed",
     "No Man's Land": "closed"
   }
 }
