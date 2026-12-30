@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-29T22:52:13.842Z",
+  "fetched_at": "2026-12-30T03:11:04.025Z",
   "source": "https://www.grousemountain.com/current_conditions",
-  "report_time_text": "3:30 PM Report",
+  "report_time_text": "8:00 PM Report",
   "lifts": {
     "Olympic Express High-Speed Quad Chair": "open",
     "Peak Quad Chair": "unknown",
@@ -24,10 +24,10 @@
     "Lower Buckhorn": "closed",
     "Lower Peak": "open",
     "Lower Side Cut": "open",
-    "Paper Trail": "open",
+    "Paper Trail": "closed",
     "Peak": "open",
     "Side Cut": "open",
-    "Skyline": "open",
+    "Skyline": "closed",
     "Tyee Chute": "open",
     "Upper Buckhorn": "closed",
     "Blazes": "open",
@@ -35,15 +35,15 @@
     "Hades": "closed",
     "Inferno": "closed",
     "Outer Limits": "closed",
-    "Devil's Advocate": "open",
-    "Purgatory": "open",
-    "Peak Glades": "open",
+    "Devil's Advocate": "closed",
+    "Purgatory": "closed",
+    "Peak Glades": "closed",
     "Grinder Tracks": "closed",
     "Expo Glades": "closed",
     "Coola's Corner": "closed",
     "Chimney": "closed",
     "Upper Blazes": "closed",
-    "Mountain Highway": "open",
+    "Mountain Highway": "closed",
     "No Man's Land": "open"
   }
 }
