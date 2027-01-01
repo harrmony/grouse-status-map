@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2027-01-01T15:51:25.954Z",
+  "fetched_at": "2027-01-01T21:54:37.650Z",
   "source": "https://www.grousemountain.com/current_conditions",
-  "report_time_text": "8:45 AM Report",
+  "report_time_text": "1:30 PM Report",
   "lifts": {
     "Olympic Express High-Speed Quad Chair": "open",
     "Peak Quad Chair": "unknown",
@@ -18,7 +18,7 @@
     "Blue Face": "closed",
     "Centennial": "open",
     "Deliverance": "open",
-    "Dogleg": "open",
+    "Dogleg": "closed",
     "Expo": "open",
     "Heaven's Sake": "open",
     "Lower Buckhorn": "closed",
